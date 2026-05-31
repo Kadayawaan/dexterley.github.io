@@ -13,4 +13,5 @@ A showcase of my career as a backend developer.
 https://kadayawaan.github.io/Portfolio/
 
 # Template Used
-https://github.com/KeelanJon
+By KeelanJon
+https://github.com/KeelanJon/minimal-resume-template

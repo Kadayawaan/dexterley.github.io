@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Portfolio</title>
+  </head>
+  <body>
+
+    <div class="container">
+      <header class="header fade-in">
+        <div class="avatar">👨‍💻</div>
+        <h1 class="name">Dexter John Ley</h1>
+        <p class="title">Student - Aspiring Backend Developer</p>
+      </header>
+
+      <section class="section fade-in stagger-2">
+        <h2 class="section-title">💻 Skills</h2>
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h3 class="card-title">Coding Languages</h3>
+              <p class="card-subtitle">Experience Gathered Over the Years</p>
+            </div>
+          </div>
+            <p class="card-meta">😊 Comfortable With:</p>
+            <p class="card-description" style="margin-bottom: 1.5rem;">
+               HTML5, Python, CSS3
+            </p>
+
+            <p class="card-meta">🙂 Familiar With:</p>
+            <p class="card-description" style="margin-bottom: 1.5rem;">
+              JavaScript, PHP, SQL
+            </p>
+
+            <p class="card-meta">🧐 Want to Learn:</p>
+            <p class="card-description">
+              React, Node.js, Django
+            </p>
+        </div>
+<br>
+      <section class="section fade-in stagger-3">
+        <h2 class="section-title">👨‍🔧 Projects</h2>
+        <div class="card">
+          <h3 class="card-title">Barangay Database Management System</h3>
+          <p class="card-meta">🛠️ HTML, PHP, SQL, CSS</p>
+          <p class="card-description">
+           An offline application designed to streamline Barangay management tasks.
+          <br><br>
+          • Tracks and manages resident and household records.<br>
+          <br>
+          • Digitalizes handling/printing of forms and certificates.<br>
+          <br>
+          • Editing and display of upcoming Barangay events.
+          </p>
+      </section>
+
+      <section class="section fade-in stagger-5">
+        <h2 class="section-title">🎓 Education</h2>
+        <div class="card">
+          <h3 class="card-title">Bachelor of Science in Information Technology</h3>
+          <p class="card-subtitle">STI College Tanay</p>
+          <p class="card-meta">📅 2023 - 2027</p>
+          <p class="card-description">
+
+          </p>
+        </div>
+      </section>
+
+      <section class="section fade-in stagger-5">
+        <h2 class="section-title">📞 Contact Information</h2>
+        <div class="card">
+          <h3 class="card-title">Reach me via:</h3>
+          <p class="card-subtitle">Email: dexterdayawon112004@gmail.com</p>
+          <p class="card-subtitle">Number: +63 960 569 8708</p>
+        </div>
+      </section>
+    </div>
+
+    <script>
+
+      document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+        anchor.addEventListener("click", function (e) {
+          e.preventDefault()
+          const target = document.querySelector(this.getAttribute("href"))
+          if (target) {
+            target.scrollIntoView({
+              behavior: "smooth",
+              block: "start",
+            })
+          }
+        })
+      })
+
+      function animateCards() {
+        const cards = document.querySelectorAll(".card")
+        cards.forEach((card, index) => {
+          card.style.animationDelay = `${index * 0.1}s`
+        })
+      }
+
+      document.addEventListener("DOMContentLoaded", function () {
+        loadTheme()
+        animateCards()
+      })
+    </script>
+  </body>
+</html>
